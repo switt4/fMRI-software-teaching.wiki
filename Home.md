@@ -6,14 +6,14 @@ The teaching materials in this wiki are designed to help new researchers get exp
 ## Example dataset
 All of the examples use the following OpenNeuro dataset: https://openneuro.org/datasets/ds000114/versions/1.0.1
 
-For each toolbox, both the "test" and "retest" sessions of the "fingerfootlips" are analyzed for a single subject.
+For each toolbox, both the `test` and `retest` sessions of the `fingerfootlips` task are analyzed for a single subject.
 
 ## SPM12
 
 ### [Getting to know the GUI interface](https://github.com/switt4/fMRI-software-teaching/wiki/SPM12---Getting-to-know-the-GUI-interface)
 
 ### Preprocessing a single fMRI dataset
-1. #### Preparing the dataset
+1. #### [Preparing the dataset](https://github.com/switt4/fMRI-software-teaching/wiki/SPM12---Preparing-the-dataset)
 1. #### Realignment (motion correction)
 1. #### Coregistration to a structural scan
 1. #### Segmentation
