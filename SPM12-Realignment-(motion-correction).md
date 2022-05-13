@@ -37,6 +37,8 @@ SPM12 performs a two-pass realignment that realigns all of the EPI volumes to th
 
    Note that the y-axis scale of these graphs adapts to the magnitude of the realignment parameters being plotted.  This is a good time to examine the overall quality and magnitude of the head motion and make notes.
 
+   If you look in the directory/folder with the original `sub-01_ses-test_task-fingerfootlips_bold.nii` dataset, you will now see a new dataset named, `rsub-01_ses-test_task-fingerfootlips_bold.nii`.  This new dataset contains the realigned data created by this SPM12 `Realign (Est & Res)` step.
+
 [[https://github.com/switt4/fMRI-software-teaching/blob/main/images/spm12/SPM12-Realign-graph-5.png|width=800px]]
 
 
