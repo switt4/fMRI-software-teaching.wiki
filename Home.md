@@ -10,7 +10,7 @@ For each toolbox, both the "test" and "retest" sessions of the "fingerfootlips" 
 
 ## SPM12
 
-### Getting to know the GUI interface
+### [Getting to know the GUI interface](https://github.com/switt4/fMRI-software-teaching/wiki/SPM12---Getting-to-know-the-GUI-interface)
 
 ### Preprocessing a single fMRI dataset
 1. #### Preparing the dataset
