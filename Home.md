@@ -14,7 +14,7 @@ For each toolbox, both the `test` and `retest` sessions of the `fingerfootlips` 
 
 ### Preprocessing a single fMRI dataset
 1. #### [Preparing the dataset](https://github.com/switt4/fMRI-software-teaching/wiki/SPM12---Preparing-the-dataset)
-1. #### Realignment (motion correction)
+1. #### [Realignment (motion correction)](https://github.com/switt4/fMRI-software-teaching/wiki/Realignment-(motion-correction))
 1. #### Coregistration to a structural scan
 1. #### Segmentation
 1. #### Normalization to standard space
